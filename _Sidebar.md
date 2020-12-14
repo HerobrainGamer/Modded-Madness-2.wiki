@@ -3,6 +3,7 @@
   * [Issues](https://github.com/HerobrainGamer/Modded-Madness-2/issues)
   * [Wiki](https://github.com/HerobrainGamer/Modded-Madness-2/wiki)
   * [CurseForge](https://www.curseforge.com/minecraft/modpacks/modded-madness-2-reloaded)
+* [Translations](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Translations)
 * [Change Logs](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs)
   * [Alpha](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-change-logs)
     * [0.6](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-06)
