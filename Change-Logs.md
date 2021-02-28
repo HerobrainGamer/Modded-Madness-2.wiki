@@ -6,6 +6,14 @@ This is a list of all the changelogs that we have done
 
 All alpha builds are not available as they not stable, and have changes that break worlds when updating between them.
 
+### Alpha 0.7
+
+Added many mods
+
+Updated mods
+
+Updated scripts n' stuff
+
 ### Alpha 0.6
 
 Added many mods
