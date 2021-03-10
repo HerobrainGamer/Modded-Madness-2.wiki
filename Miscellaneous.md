@@ -1,28 +1,34 @@
 # World Settings
 
-Recommended World Type: Biome Bundle O' Plenty (Create OTG World)
+Recommended World Type: Biomes O' Plenty
 
-Other Recommended World Type: Realistic (Create New World)
+Other Recommended World Type: Realistic
+
+Sky Block World Type: Garden of Glass
 
 # Server Settings
 
-**Biome Bundle O' Plenty**
+**Biomes O' Plenty**
 
-level-type=OTG
-
-level-name=BBOP
+level-type=BIOMESOP
 
 **Quark Realistic**
 
 level-type=quark_realistic
 
+**Botania Garden of Glass**
+
+level-type=botania-skyblock
+
+New GoG Islands command: /botania-skyblock-spread <player name> or /botania-skyblock-spread @p[r=3] for command blocks
+
 # Pack Modes
 
-We have 3 modes Normal, Expert & Kappa
+We have 2 modes Regular & Insanity
 
 To change between modes you can load into a world and type "/packmode" or
 
-go to "/config/packmode.cfg" and change the "S:packMode=normal" to expert or kappa on
+go to "/config/packmode.cfg" and change the "S:packMode=regular" to insanity on
 
 **both your Client & Server. Either option requires a complete restart of the pack.**
 
