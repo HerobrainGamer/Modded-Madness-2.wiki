@@ -6,6 +6,7 @@
 * [Translations](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Translations)
 * [Change Logs](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs)
   * [Alpha](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-change-logs)
+    * [0.7](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-07)
     * [0.6](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-06)
     * [0.5](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-05)
     * [0.4](https://github.com/HerobrainGamer/Modded-Madness-2/wiki/Change-Logs#alpha-04)
